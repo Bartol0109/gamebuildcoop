@@ -1,0 +1,589 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 234a617ad6dd8eb4c8828e0f2a425198, type: 3}
+  m_Name: Customer Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::CustomerDialogue
+  impatience: {x: 30, y: 60, z: 120}
+  foodImpatience: {x: 90, y: 120, z: 180}
+  pause: 5
+  guestPause: {x: 16, y: 28}
+  atOnce: 2
+  remember: 8
+  noticeDistance: 7
+  mostReactions: 2
+  groups:
+  - name: Waiting to order, relaxed
+    on: 0
+    mood: {x: 0, y: 0}
+    satisfaction: {x: 0, y: 100}
+    feelings: 6
+    because: 0
+    cooldown: 25
+    chance: 0.35
+    priority: 0
+    lines:
+    - At least the weather is nice.
+    - I could really use a drink.
+    - Nice place. I think.
+    - So many burgers, so little time.
+  - name: Waiting to order, impatient
+    on: 0
+    mood: {x: 1, y: 1}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - I'm getting hungry.
+    - Any chance of getting served?
+    - Anyone seen the waiter?
+    - Hello? Anyone?
+    - Should I wave again?
+  - name: Waiting to order, annoyed
+    on: 0
+    mood: {x: 2, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - Can someone take my order?
+    - Is anyone working here?
+    - Did they forget about me?
+    - I'm still waiting, you know.
+    - Am I invisible?
+  - name: Waiting for food, relaxed
+    on: 2
+    mood: {x: 0, y: 0}
+    satisfaction: {x: 0, y: 100}
+    feelings: 6
+    because: 0
+    cooldown: 25
+    chance: 0.35
+    priority: 0
+    lines:
+    - That kitchen looks busy.
+    - I hope the food is worth it.
+    - This better be a good burger.
+    - I can almost smell it.
+  - name: Waiting for food, impatient
+    on: 2
+    mood: {x: 1, y: 1}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - Hopefully it's coming soon.
+    - Maybe the kitchen is busy.
+    - Are they still cooking?
+    - I wonder what's happening in there.
+    - Is my order ready yet?
+  - name: Waiting for food, annoyed
+    on: 2
+    mood: {x: 2, y: 2}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - What's taking so long?
+    - I'm starving over here.
+    - How much longer?
+    - I think they forgot my order.
+    - Come on, I'm hungry.
+  - name: Waiting for food, very annoyed
+    on: 2
+    mood: {x: 3, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - Where the hell is my food?
+    - Are they raising the cow first?
+    - I'm starting to lose patience.
+    - I'll be a fossil before that burger comes.
+  - name: Waiting for drinks
+    on: 3
+    mood: {x: 0, y: 1}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 0.6
+    priority: 0
+    lines:
+    - I could really use a drink.
+    - A little something to drink, maybe?
+    - My throat is drier than the beach.
+  - name: Waiting for drinks, annoyed
+    on: 3
+    mood: {x: 2, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - Are they squeezing every orange by hand?
+    - I ordered a juice, not a desert.
+    - Is the sea water free, at least?
+  - name: Waiting too long
+    on: 1
+    mood: {x: 2, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - This is taking forever.
+    - I've been waiting for ages.
+    - I haven't got all day.
+  - name: Order taken late
+    on: 4
+    mood: {x: 1, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 0.8
+    priority: 1
+    lines:
+    - Finally, some movement!
+    - Oh, hello there!
+    - I was about to eat the menu.
+  - name: Food on the floor
+    on: 5
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 10
+    chance: 1
+    priority: 1
+    lines:
+    - I hope that's not mine.
+    - Well, that's not good.
+    - Please tell me that's not my burger.
+    - Oops.
+    - That doesn't look very hygienic.
+    - Are they seriously going to serve that?
+    - Glad that's not my food.
+    - Someone's having a bad day.
+    - Five-second rule, huh?
+    - That burger had a rough landing.
+    - Please make me a fresh one.
+    - There goes someone's lunch.
+    - That's unfortunate.
+    - Nice catch... almost.
+    - I didn't see anything.
+    - Well, there goes the tip.
+    - Is this part of the service?
+    - That's one way to serve a burger.
+    - I suddenly lost my appetite.
+  - name: Drink on the floor
+    on: 6
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 10
+    chance: 1
+    priority: 1
+    lines:
+    - Someone get a mop.
+    - Oops.
+    - Well, that's not good.
+    - Nice catch... almost.
+    - I hope that's not mine.
+    - Is this part of the service?
+    - The floor was thirsty too.
+    - That's unfortunate.
+  - name: Good food arrives
+    on: 7
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - That looks delicious!
+    - Now that's a burger.
+    - Smells amazing.
+    - Thank you!
+    - Looks pretty good.
+    - Exactly what I wanted.
+    - This looks great.
+    - Time to eat!
+  - name: Good food arrives late
+    on: 7
+    mood: {x: 2, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Finally!
+    - Worth the wait.
+    - It does exist!
+  - name: Good meal
+    on: 8
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 78, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - That was really good.
+    - I'd come here again.
+    - Great burger!
+    - That hit the spot.
+    - Delicious!
+    - I'm full.
+  - name: Good meal, quick service
+    on: 8
+    mood: {x: 0, y: 1}
+    satisfaction: {x: 78, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Pretty good service.
+    - That was quick, too!
+  - name: All right
+    on: 8
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 50, y: 78}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Not bad at all.
+    - I'm full.
+    - It was fine.
+  - name: Slow service
+    on: 8
+    mood: {x: 2, y: 3}
+    satisfaction: {x: 0, y: 78}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Bring a book next time.
+    - Good thing I had nothing else planned.
+  - name: Leaving happy
+    on: 9
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 75, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 0.5
+    priority: 0
+    lines:
+    - See you next time!
+    - Bye, everyone!
+    - Back to the beach.
+  - name: Leaving unhappy
+    on: 9
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 45}
+    feelings: 0
+    because: 0
+    cooldown: 25
+    chance: 0.6
+    priority: 0
+    lines:
+    - I'll cook at home tomorrow.
+    - My review will be... detailed.
+  - name: Greeted
+    on: 10
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Hello!
+    - Hi there!
+    - Good afternoon!
+    - Hey!
+    - Thank you!
+    - Nice to be here.
+    - Lovely place!
+    - Hello, how are you?
+    - Thanks for the welcome!
+    - Glad to be here.
+  - name: Quick service
+    on: 11
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 6
+    because: 0
+    cooldown: 60
+    chance: 1
+    priority: 2
+    lines:
+    - Great service!
+    - That was quick!
+    - Now that's good service.
+  - name: Happy, waiting to order
+    on: 0
+    mood: {x: 0, y: 0}
+    satisfaction: {x: 0, y: 100}
+    feelings: 4
+    because: 0
+    cooldown: 25
+    chance: 0.5
+    priority: 0
+    lines:
+    - This place is pretty nice.
+    - Lovely restaurant.
+    - Everything looks great.
+  - name: Happy, waiting for food
+    on: 2
+    mood: {x: 0, y: 0}
+    satisfaction: {x: 0, y: 100}
+    feelings: 4
+    because: 0
+    cooldown: 25
+    chance: 0.5
+    priority: 0
+    lines:
+    - This place is pretty nice.
+    - I'm enjoying this.
+    - Lovely restaurant.
+    - Everything looks great.
+  - name: Happy, after the meal
+    on: 8
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 4
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - I'd definitely come back.
+    - Now that's good service.
+    - Lovely restaurant.
+  - name: Neutral, waiting to order
+    on: 0
+    mood: {x: 0, y: 0}
+    satisfaction: {x: 0, y: 100}
+    feelings: 2
+    because: 0
+    cooldown: 25
+    chance: 0.35
+    priority: 0
+    lines:
+    - It's alright.
+    - Pretty average so far.
+  - name: Neutral, waiting for food
+    on: 2
+    mood: {x: 0, y: 1}
+    satisfaction: {x: 0, y: 100}
+    feelings: 2
+    because: 0
+    cooldown: 25
+    chance: 0.4
+    priority: 0
+    lines:
+    - Let's see how the food is.
+    - Hopefully it's good.
+    - Pretty average so far.
+    - It's alright.
+  - name: Neutral, after the meal
+    on: 8
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 2
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Not bad.
+    - I guess it's fine.
+    - Nothing special.
+    - Could be better.
+  - name: Angry, nobody takes the order
+    on: 0
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 1
+    because: 2
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - Is anyone even working here?
+    - What kind of service is this?
+    - I've been waiting forever.
+    - I should've gone somewhere else.
+  - name: Angry, no food
+    on: 2
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 1
+    because: 2
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - Where the hell is my food?
+    - This is ridiculous.
+    - I've been waiting forever.
+    - Absolutely unbelievable.
+    - I should've gone somewhere else.
+  - name: Angry, no drinks
+    on: 3
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 1
+    because: 2
+    cooldown: 25
+    chance: 1
+    priority: 0
+    lines:
+    - This is ridiculous.
+    - What kind of service is this?
+    - I've been waiting forever.
+  - name: Turns angry from waiting
+    on: 12
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 2
+    cooldown: 0
+    chance: 1
+    priority: 1
+    lines:
+    - This is ridiculous.
+    - What kind of service is this?
+    - Absolutely unbelievable.
+  - name: Turns angry from a mess
+    on: 12
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 4
+    cooldown: 0
+    chance: 1
+    priority: 1
+    lines:
+    - This place is a mess.
+    - Do they ever clean up in here?
+  - name: Angry, after the meal, waited
+    on: 8
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 1
+    because: 2
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Worst service I've had in a while.
+    - I should've gone somewhere else.
+  - name: Leaving angry
+    on: 9
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 1
+    because: 0
+    cooldown: 25
+    chance: 1
+    priority: 1
+    lines:
+    - I don't think I'll be coming back.
+  - name: Leaving angry, waited
+    on: 9
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 1
+    because: 2
+    cooldown: 25
+    chance: 1
+    priority: 1
+    lines:
+    - Worst service I've had in a while.
+    - I don't think I'll be coming back.
+  - name: Walking out
+    on: 13
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 0
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - For this, you get a bad review!
+    - One star. And that's generous.
+    - That's it, I'm leaving!
+    - Enjoy your one-star review.
+    - Everyone will hear about this!
+    - I want to speak to the manager. Never mind, I'm leaving.
+  - name: Walking out, waited
+    on: 13
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 2
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - Forget it, I'll eat somewhere else!
+    - Waited forever, got nothing. One star!
+    - I'm writing a review. I had plenty of time to think about it.
+  - name: Walking out, food
+    on: 13
+    mood: {x: 0, y: 3}
+    satisfaction: {x: 0, y: 100}
+    feelings: 0
+    because: 3
+    cooldown: 0
+    chance: 1
+    priority: 2
+    lines:
+    - The seagulls can have that burger. One star!
+    - My review will start with that burger.

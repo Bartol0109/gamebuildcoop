@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f360915717622914daa4a5fe243776b4, type: 3}
+  m_Name: Spunkin
+  m_EditorClassIdentifier: Assembly-CSharp::Product
+  displayName: Spunkin
+  kind: 1
+  fried: 0
+  fish: 0
+  price: 3
+  icon: {fileID: 21300000, guid: 1bb4d113de8f20742ac22de7493b4217, type: 3}
+  prefab: {fileID: 8886020590658510307, guid: e22b5b7fca75f3c46bae6a7c55990fa5, type: 3}

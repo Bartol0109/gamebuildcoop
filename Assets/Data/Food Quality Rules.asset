@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e440d423e73799045bf0d91d5bc7f0f8, type: 3}
+  m_Name: Food Quality Rules
+  m_EditorClassIdentifier: Assembly-CSharp::FoodQuality
+  excellent: 90
+  good: 72
+  average: 50
+  poor: 25
+  extraIngredient: 7
+  outOfPlace: 9
+  rawBelow: 0.4
+  raw: 55
+  undercooked: {x: 34, y: 12}
+  overcooked: {x: 8, y: 24}
+  burnt: 45
+  cooling: {x: 120, y: 300}
+  cold: 15

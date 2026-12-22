@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06cd894ab20cc9b4090b1d0bbefdfc13, type: 3}
+  m_Name: Fish Common Fish
+  m_EditorClassIdentifier: Assembly-CSharp::FishSpecies
+  displayName: Common Fish
+  icon: {fileID: 21300000, guid: 368cacad146370e4bae4df8738a5f05a, type: 3}
+  model: {fileID: 919132149155446097, guid: 39bf7df187b06c546a6edfe75a138c65, type: 3}
+  length: 0.32
+  bait: bait-worms
+  share: 70
+  hotShare: 50
+  strength: 0.8
+  fight: 2.6
+  price: 0
+  supply: {fileID: 11400000, guid: 3279010e664d1dd45b6328a0bb16bc2f, type: 2}
+  dish: {fileID: 11400000, guid: 35473924f2550f147b27b3f7633e3a6e, type: 2}
+  recipe: {fileID: 11400000, guid: 97ae7d1ea511784418a57deb71077776, type: 2}

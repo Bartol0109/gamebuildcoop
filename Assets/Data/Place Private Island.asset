@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b1b028abafdb0d49b100b5e7a7c341a, type: 3}
+  m_Name: Place Private Island
+  m_EditorClassIdentifier: Assembly-CSharp::PlaceOffer
+  displayName: Private Island
+  description: Three palms, one hut and nobody complaining about the noise.
+  picture: {fileID: 21300000, guid: ea6683cafffc6954387745b3652fd968, type: 3}
+  tables: 20
+  price: 0

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f360915717622914daa4a5fe243776b4, type: 3}
+  m_Name: Rare Fish
+  m_EditorClassIdentifier: Assembly-CSharp::Product
+  displayName: Rare Fish
+  kind: 0
+  fried: 0
+  fish: 1
+  price: 20
+  icon: {fileID: 21300000, guid: c2b59e743f26d1249a7c3679bb867d20, type: 3}
+  prefab: {fileID: 4380217106542241655, guid: e7c6acc0542a5ee4eb62a7b5305447df, type: 3}

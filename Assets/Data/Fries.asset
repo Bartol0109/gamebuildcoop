@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25165dfe42e03c942b7bb01fff37d5d0, type: 3}
+  m_Name: Fries
+  m_EditorClassIdentifier: Assembly-CSharp::Ingredient
+  displayName: Fries
+  icon: {fileID: 21300000, guid: cc003a716a04bce4e9b9a96985e82665, type: 3}
+  model: {fileID: 919132149155446097, guid: 2729fbcd60920864694ea3e06d54a344, type: 3}
+  height: 0.165
+  bottle: {fileID: 0}
+  needsCooking: 0
+  cooking: {fileID: 11400000, guid: ff895c02b98f8a44487d2493079d4fa2, type: 2}
+  fried: 1
+  piece: {fileID: 919132149155446097, guid: 3da3b2a80cae5d34e8623c30fed40351, type: 3}
+  price: -1
+  importance: 60
+  whenMissing: Where are my fries?

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f360915717622914daa4a5fe243776b4, type: 3}
+  m_Name: Cunka Cunka
+  m_EditorClassIdentifier: Assembly-CSharp::Product
+  displayName: Cunka Cunka
+  kind: 1
+  fried: 0
+  fish: 0
+  price: 3
+  icon: {fileID: 21300000, guid: ac951d4cd144204418654163c8a23007, type: 3}
+  prefab: {fileID: 6218915853951941987, guid: 71eac117183f76b4eb93599e05a3f85b, type: 3}

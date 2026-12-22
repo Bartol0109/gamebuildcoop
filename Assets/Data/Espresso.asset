@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f360915717622914daa4a5fe243776b4, type: 3}
+  m_Name: Espresso
+  m_EditorClassIdentifier: Assembly-CSharp::Product
+  displayName: Espresso
+  kind: 1
+  fried: 0
+  price: 3
+  icon: {fileID: 21300000, guid: 4537169745e00044bb6ee591e3243be7, type: 3}
+  prefab: {fileID: 1588481789950931596, guid: 299eed4a653d8e74eafb11d52de3d8c5, type: 3}

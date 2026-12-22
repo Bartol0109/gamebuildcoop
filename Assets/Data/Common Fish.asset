@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f360915717622914daa4a5fe243776b4, type: 3}
+  m_Name: Common Fish
+  m_EditorClassIdentifier: Assembly-CSharp::Product
+  displayName: Common Fish
+  kind: 0
+  fried: 0
+  fish: 1
+  price: 10
+  icon: {fileID: 21300000, guid: 368cacad146370e4bae4df8738a5f05a, type: 3}
+  prefab: {fileID: 53532248990415730, guid: 90d1d57e12e01304ebcfb2c84c1272a6, type: 3}

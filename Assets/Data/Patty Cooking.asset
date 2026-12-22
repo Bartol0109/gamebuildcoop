@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81d7c39535f19854ba5b6283b979671b, type: 3}
+  m_Name: Patty Cooking
+  m_EditorClassIdentifier: Assembly-CSharp::CookingProfile
+  cookedAt: 14
+  overcookedAt: 25
+  burntAt: 36
+  raw: {r: 0.91, g: 0.52, b: 0.5, a: 1}
+  halfway: {r: 0.72, g: 0.45, b: 0.36, a: 1}
+  cooked: {r: 0.478, g: 0.263, b: 0.137, a: 1}
+  overcooked: {r: 0.26, g: 0.14, b: 0.085, a: 1}
+  burnt: {r: 0.07, g: 0.06, b: 0.06, a: 1}

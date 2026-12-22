@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 185dae62527fe574e90d56403abc67e1, type: 3}
+  m_Name: Fries Recipe
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  result: {fileID: 11400000, guid: 809405d0fc578b64c9817de82214ad03, type: 2}
+  steps:
+  - {fileID: 11400000, guid: 04a2c1a7a1f9a2e469bb73a45ff7c37d, type: 2}
+  everything: []
+  chance: 0.55
+  twoPatties: 0.12

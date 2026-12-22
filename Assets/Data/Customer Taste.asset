@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2406197cd2570c44f96c98ce95988c4d, type: 3}
+  m_Name: Customer Taste
+  m_EditorClassIdentifier: Assembly-CSharp::CustomerTaste
+  start: 60
+  happyFrom: 70
+  neutralFrom: 40
+  events:
+  - on: 0
+    points: 10
+    because: 0
+  - on: 1
+    points: -5
+    because: 1
+  - on: 2
+    points: 10
+    because: 0
+  - on: 3
+    points: 15
+    because: 0
+  - on: 4
+    points: 5
+    because: 0
+  - on: 5
+    points: 5
+    because: 0
+  - on: 6
+    points: 15
+    because: 0
+  - on: 7
+    points: 8
+    because: 0
+  - on: 8
+    points: -20
+    because: 3
+  - on: 9
+    points: -30
+    because: 3
+  - on: 10
+    points: -10
+    because: 3
+  - on: 11
+    points: -8
+    because: 2
+  - on: 12
+    points: -5
+    because: 4
+  fastOrder: 20
+  fastFood: 90
+  fastDrink: 90
+  incompleteAfter: 60
+  orderPatience:
+    free: 30
+    ramp: 60
+    perSecond: 0.35
+    most: 40
+  foodPatience:
+    free: 120
+    ramp: 60
+    perSecond: 0.4
+    most: 60
+  drinkPatience:
+    free: 120
+    ramp: 60
+    perSecond: 0.25
+    most: 30
+  refuseRaw: 0.85
+  refuseBurnt: 0.25
+  refuseTerrible: 0.35
+  disappointed:
+  - Who made this?
+  - This is disappointing.
+  - I expected something better.
+  unhappy:
+  - I'm not happy with this.
+  - I won't be coming back for that.
+  - That was disappointing.
+  refuses:
+  - I can't eat this.
+  - No way I'm eating that.
+  severalMissing: Is something missing?
+  problems:
+  - problem: 0
+    lines:
+    - Is something missing?
+  - problem: 1
+    lines:
+    - That's not what I expected.
+    - That's a lot of everything...
+  - problem: 2
+    lines:
+    - This doesn't look right.
+    - Is it upside down?
+  - problem: 3
+    lines:
+    - This meat is raw!
+    - Is this still moving?
+  - problem: 4
+    lines:
+    - It's still pink inside.
+    - The meat needs more time.
+  - problem: 5
+    lines:
+    - The meat is a bit dry.
+    - That was on the grill too long.
+  - problem: 6
+    lines:
+    - This burger is burnt.
+  - problem: 7
+    lines:
+    - It's gone cold.
+  fries:
+  - problem: 3
+    lines:
+    - These fries are raw!
+    - Is this just... potato?
+  - problem: 4
+    lines:
+    - The fries are all soft.
+    - These needed more time.
+  - problem: 5
+    lines:
+    - The fries are a bit dark.
+    - Crunchy. Very crunchy.
+  - problem: 6
+    lines:
+    - Are these fries or charcoal?
+    - The fries are burnt!
+  - problem: 8
+    lines:
+    - These are swimming in oil.
+    - I need ten more napkins.
+  - problem: 7
+    lines:
+    - The fries have gone cold.

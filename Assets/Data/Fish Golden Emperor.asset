@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06cd894ab20cc9b4090b1d0bbefdfc13, type: 3}
+  m_Name: Fish Golden Emperor
+  m_EditorClassIdentifier: Assembly-CSharp::FishSpecies
+  displayName: Golden Emperor
+  icon: {fileID: 21300000, guid: 8431b6329c2ae9c45b29464eb6552f3e, type: 3}
+  model: {fileID: 919132149155446097, guid: 73c2f513ef2b8d042b28aead41ef9a39, type: 3}
+  length: 0.62
+  bait: bait-lures
+  share: 25
+  hotShare: 45
+  strength: 1.9
+  fight: 8.5
+  price: 120
+  supply: {fileID: 0}
+  dish: {fileID: 0}
+  recipe: {fileID: 0}
