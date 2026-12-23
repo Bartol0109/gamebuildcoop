@@ -465,6 +465,7 @@ public class Coop : MonoBehaviour
         if (!m.body && !(m.body = RemotePlayer.Create(m.name))) return;
         m.body.Read(r);
         m.role = m.body.Role;
+        if (host && world && world.Cast) world.Cast.HandsOf(m).Work();
     }
 
     // ------------------------------------------------------------------ every frame

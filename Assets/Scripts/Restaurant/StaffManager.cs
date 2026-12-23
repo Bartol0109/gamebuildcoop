@@ -38,9 +38,21 @@ public class StaffManager : MonoBehaviour
         }
     }
 
-    /// Back to work as soon as the job is free again.
+    readonly float[] since = new float[3];
+    /// What somebody is in the middle of is finished first, but not for longer than this.
+    const float Last = 6;
+
+    /// Whoever's job a player has taken goes; back to work as soon as the job is free again.
     void Update()
     {
+        // in a friend's game the host says who is there
+        for (int i = 0; i < Employees.Length && !Coop.IsGuest; i++)
+        {
+            var ai = Employees[i];
+            if (!ai || !ai.gameObject.activeSelf || ai == waiter && waiter.Robot || !HasPlayer(ai.Role)) { since[i] = 0; continue; }
+            since[i] += Time.deltaTime;
+            if (since[i] > Last || since[i] > .1f && !ai.Holding && (ai.Doing is "Idle" or "ReturningToIdle")) ai.GoHome();
+        }
         foreach (var ai in Employees) if (ai && !ai.gameObject.activeSelf && AiMayWork(ai.Role)) ai.Restart();
     }
 

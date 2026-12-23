@@ -321,5 +321,9 @@ Zadnja izmjena: 19. 12. 2026.
 - Step 5 done: invites and saving. `Router` asks the host's router for a way in (UPnP) only when he clicks "Invite over the Internet", `Invite` is the 12-letter code (address, port, secret, checksum). Friends have names, and the save keeps `friends` with job and place (`SaveGame.Remember/Known`, `Coop.PutBack`).
 - `RelayWay` (Unity Relay, package com.unity.services.multiplayer) is used as soon as the project has a cloudProjectId, otherwise `Router` (UPnP). `NetLink` has several `Road`s: friends in the house come straight, the others through the relay. Linked to the Unity Cloud project "We Got an Order"; tested with the real service, two games on one computer.
 - The pause menu can host the running game: it is saved and loaded again (`Coop.HostFromHere`).
+- Whoever's job a player takes goes home (`StaffManager.Update`, `StaffAI.GoHome`), also for a friend, and comes back when the job is free. Only the host decides this.
 - `NetLink.Far` (development builds) plays with lag and loss. Test builds have their own save folder (product name + " TEST") and use another port, because the owner may be playing.
 - Raise `Coop.Version` whenever a message changes.
+
+## Start of the game
+- No Unity splash screen. `TrailerIntro` plays `Assets/StreamingAssets/Trailer.mp4` before the main menu; any key or click skips it. To change the film, replace the file (also possible in a finished build).

@@ -71,6 +71,16 @@ public abstract class StaffAI : MonoBehaviour
         StartCoroutine(Live());
     }
 
+    /// A player has this job now: everything is put down, and the place is free.
+    public void GoHome()
+    {
+        StopAllCoroutines();
+        PutEverythingBack();
+        Straighten();
+        Body.StopWalking();
+        gameObject.SetActive(false);
+    }
+
     /// Don't wait for the next look at the orders.
     public void CheckOrdersNow() => hurry = true;
 

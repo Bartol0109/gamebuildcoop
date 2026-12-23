@@ -58,11 +58,14 @@ public class RemoteHands
         PlayerRoles.All.Add(roles);
     }
 
+    /// He has the job he says he has: whoever did it until now goes.
+    public void Work() { if (roles.Current != Mate.role) roles.Set(Mate.role); }
+
     public void See(Vector3 eye, Vector3 forward)
     {
         body.transform.position = eye;
         Proxy.view.rotation = Quaternion.LookRotation(forward);
-        if (Mate.body && roles.Current != Mate.role) roles.Set(Mate.role);
+        if (Mate.body) Work();
     }
 
     public void Leave()
